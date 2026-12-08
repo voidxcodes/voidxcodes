@@ -1,8 +1,8 @@
-<!-- BOTIFYX | GitHub Profile README -->
+<!-- ᴠᴏɪᴅxᴄᴏᴅᴇꜱ | GitHub Profile README -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:19000A,100:DC143C&height=220&section=header&text=BOTIFYX&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=Building%20bots.%20Automating%20everything.&descSize=16&descColor=FF647C&animation=fadeIn" width="100%" alt="BOTIFYX banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:19000A,100:DC143C&height=220&section=header&text=BOTIFYX&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=Building%20bots.%20Automating%20everything.&descSize=16&descColor=FF647C&animation=fadeIn" width="100%" alt="ᴠᴏɪᴅxᴄᴏᴅᴇꜱ banner"/>
 
 <a href="https://github.com/botifyx-bots">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&width=600&height=40&lines=Python+Developer;Telegram+Bot+Developer;Automation+%26+Backend+Projects;Learning%2C+Building%2C+Improving" alt="Developer introduction"/>
@@ -10,8 +10,8 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-botifyx--bots-111111?style=flat-square&logo=github&logoColor=DC143C)](https://github.com/botifyx-bots)
-[![Telegram](https://img.shields.io/badge/Telegram-Updates-111111?style=flat-square&logo=telegram&logoColor=DC143C)](https://t.me/BotifyX_Pro_Botz)
+[![GitHub](https://img.shields.io/badge/GitHub-botifyx--bots-111111?style=flat-square&logo=github&logoColor=DC143C)](https://github.com/voidxcodes)
+[![Telegram](https://img.shields.io/badge/Telegram-Updates-111111?style=flat-square&logo=telegram&logoColor=DC143C)](https://t.me/voidxcodes)
 ![Focus](https://img.shields.io/badge/Focus-Telegram%20Bots-111111?style=flat-square&logo=telegram&logoColor=DC143C)
 
 *「 Code with purpose. Build with passion. 」*
@@ -23,7 +23,7 @@
 ## `01` — About Me
 
 ```python
-class BotifyX:
+class void:
     name = "Qυαɳxι ヅ ⁶⁶⁶"
     role = "Python & Telegram Bot Developer"
     interests = [
@@ -98,10 +98,10 @@ Every project is another opportunity to learn something new.
 
 <div align="center">
 
-<a href="https://t.me/BotifyX_Pro_Botz">
+<a href="https://t.me/voidxcodes">
   <img src="https://img.shields.io/badge/Telegram-Updates_Channel-DC143C?style=for-the-badge&logo=telegram&logoColor=white&labelColor=111111" alt="Telegram updates channel"/>
 </a>
-<a href="https://github.com/botifyx-bots">
+<a href="https://github.com/voidxcodes">
   <img src="https://img.shields.io/badge/GitHub-Explore_Projects-DC143C?style=for-the-badge&logo=github&logoColor=white&labelColor=111111" alt="GitHub projects"/>
 </a>
 
