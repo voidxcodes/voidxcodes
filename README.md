@@ -2,15 +2,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:19000A,100:DC143C&height=220&section=header&text=BOTIFYX&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=Building%20bots.%20Automating%20everything.&descSize=16&descColor=FF647C&animation=fadeIn" width="100%" alt="ᴠᴏɪᴅxᴄᴏᴅᴇꜱ banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:19000A,100:DC143C&height=220&section=header&text=ᴠᴏɪᴅxᴄᴏᴅᴇꜱ&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=Building%20bots.%20Automating%20everything.&descSize=16&descColor=FF647C&animation=fadeIn" width="100%" alt="ᴠᴏɪᴅxᴄᴏᴅᴇꜱ banner"/>
 
-<a href="https://github.com/botifyx-bots">
+<a href="https://github.com/voidxcodes">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=DC143C&center=true&vCenter=true&width=600&height=40&lines=Python+Developer;Telegram+Bot+Developer;Automation+%26+Backend+Projects;Learning%2C+Building%2C+Improving" alt="Developer introduction"/>
 </a>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-botifyx--bots-111111?style=flat-square&logo=github&logoColor=DC143C)](https://github.com/voidxcodes)
+[![GitHub](https://img.shields.io/badge/GitHub-voidxcodes-111111?style=flat-square&logo=github&logoColor=DC143C)](https://github.com/voidxcodes)
 [![Telegram](https://img.shields.io/badge/Telegram-Updates-111111?style=flat-square&logo=telegram&logoColor=DC143C)](https://t.me/voidxcodes)
 ![Focus](https://img.shields.io/badge/Focus-Telegram%20Bots-111111?style=flat-square&logo=telegram&logoColor=DC143C)
 
@@ -113,6 +113,6 @@ Every project is another opportunity to learn something new.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC143C,50:19000A,100:050505&height=120&section=footer" width="100%" alt="Crimson footer"/>
 
-<sub>BOTIFYX · Code. Automate. Evolve.</sub>
+<sub>ᴠᴏɪᴅxᴄᴏᴅᴇꜱ · Code. Automate. Evolve.</sub>
 
 </div>
